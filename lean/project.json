@@ -1,0 +1,38 @@
+{
+ "needs": [
+  "shared",
+  "pke-from-three-xors"
+ ],
+ "trusted": [
+  "ThreeXorsKeyExchange.Definitions",
+  "ThreeXorsKeyExchange.Statements"
+ ],
+ "checks": {
+  "main": {
+   "modules": [
+    "ThreeXorsKeyExchange.Main"
+   ],
+   "statements": [
+    "ThreeXorsKeyExchange.Statements"
+   ],
+   "theorems": [
+    "ThreeXorsKeyExchange.main_theorem",
+    "ThreeXorsKeyExchange.protocol_theorem",
+    "ThreeXorsKeyExchange.exchange_is_secure",
+    "ThreeXorsKeyExchange.any_stretch",
+    "ThreeXorsKeyExchange.any_stretch_protocol",
+    "ThreeXorsKeyExchange.any_exponent",
+    "ThreeXorsKeyExchange.seven_fifths"
+   ],
+   "steps": [
+    "ThreeXorsKeyExchange.exchange_eq",
+    "ThreeXorsKeyExchange.exchange_run",
+    "ThreeXorsKeyExchange.encrypts_with_coins",
+    "ThreeXorsKeyExchange.exchange_efficient",
+    "ThreeXorsKeyExchange.exchangeExists_of_encryption",
+    "ThreeXorsKeyExchange.encryption_of_hard",
+    "ThreeXorsKeyExchange.power_has_polynomial_stretch"
+   ]
+  }
+ }
+}

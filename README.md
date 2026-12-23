@@ -244,7 +244,8 @@ its paper. The proofs were not read, since the kernels check them.
   no polynomial-time attack is known. From about *n*<sup>1.5</sup> outputs on, attacks in polynomial time are known,
   so there the assumption is likely false and the theorem then says nothing. Below
   *n*<sup>1.5</sup> there are attacks in subexponential time, for instance about exp(*n*<sup>0.2</sup>) at
-  *n*<sup>1.4</sup> outputs, so the function is not exponentially hard.
+  *n*<sup>1.4</sup> outputs, so the function is not exponentially hard. [`experiments/`](experiments) runs such an attack
+  at toy size.
 - **Nobody will run this protocol.** The encryption scheme of note 000018 has keys of λ<sup>C</sup> bits for a constant
   C above 2^2^2^2^42000. The theorem is about what key exchange requires, not about a usable system.
 - **The eavesdropper only listens.** Key agreement here is against a passive attacker, as in Diffie and Hellman's

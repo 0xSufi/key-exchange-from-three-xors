@@ -1,0 +1,74 @@
+built 1190 of 1190 modules
+OK Shared.Complexity.Definitions.TuringMachine 0s
+OK Shared.Cryptography.Definitions.Levels 3s
+OK Shared.Complexity.Definitions.Bits 3s
+OK Shared.Complexity.Definitions.Encoding 4s
+OK Shared.Probability.Definitions 4s
+OK Shared.LinearAlgebra.Definitions.Spectral 5s
+OK Shared.Complexity.Definitions.PolyTime 3s
+OK Shared.Complexity.Definitions.Netlist 3s
+OK Shared.Cryptography.Definitions.Protocols 3s
+OK Shared.Cryptography.Definitions.Queries 3s
+OK Shared.Cryptography.Definitions.Attackers 3s
+OK Shared.Quantum.Definitions.States 3s
+OK Shared.Complexity.Definitions.Oracle 2s
+OK Shared.Cryptography.Definitions.Algorithms 2s
+OK Shared.Cryptography.Definitions.LocalFunctions 2s
+OK Shared.Quantum.Definitions.Circuits 3s
+OK Shared.Complexity.Definitions.Classes 2s
+OK Shared.Cryptography.Definitions.Obfuscation 3s
+OK Shared.Cryptography.Definitions.KeyAgreement 3s
+OK Shared.Cryptography.Definitions.Encryption 3s
+OK Shared.Cryptography.Definitions.Pseudorandomness 3s
+OK Shared.Quantum.Definitions.Adversaries 3s
+OK Shared.Complexity.Definitions.Promise 2s
+OK ThreeXorsKeyExchange.Definitions 2s
+OK ThreeXors.Paper.Definitions 2s
+OK ThreeXorsKeyExchange.Statements 2s
+OK Shared.Quantum.Definitions.Efficient 2s
+OK ThreeXors.Paper.StatementsInFull 2s
+OK ThreeXorsKeyExchange.QuantumDefinitions 2s
+OK Shared.Quantum.Definitions.PublicKey 2s
+OK ThreeXors.Paper.QuantumStatements 2s
+OK ThreeXorsKeyExchange.QuantumStatements 2s
+built 32 of 32 modules
+TRUSTED 7 files, 506 lines
+LIBRARY 25 files, 2063 lines
+CONTROL the ill-typed definition was rejected
+CONTROL the wrong proof was rejected
+CONTROL the theorem restated as True was rejected
+PASS ThreeXorsKeyExchange.main_theorem : ThreeXorsKeyExchange.MainTheorem (23151 declarations replayed)
+PASS ThreeXorsKeyExchange.protocol_theorem : ThreeXorsKeyExchange.ProtocolTheorem (21 declarations replayed)
+PASS ThreeXorsKeyExchange.exchange_is_secure : ThreeXorsKeyExchange.ExchangeIsSecure (0 declarations replayed)
+PASS ThreeXorsKeyExchange.any_stretch : ThreeXorsKeyExchange.AnyStretch (0 declarations replayed)
+PASS ThreeXorsKeyExchange.any_stretch_protocol : ThreeXorsKeyExchange.AnyStretchProtocol (0 declarations replayed)
+PASS ThreeXorsKeyExchange.any_exponent : ThreeXorsKeyExchange.AnyExponent (5 declarations replayed)
+PASS ThreeXorsKeyExchange.seven_fifths : ThreeXorsKeyExchange.SevenFifths (4 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.exchange_eq [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.exchange_run (1 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.encrypts_with_coins (1 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.exchange_efficient [26 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.exchangeExists_of_encryption [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.encryption_of_hard (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.power_has_polynomial_stretch (0 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP main 45afa3d4f85ebabf passed
+PASS ThreeXorsKeyExchange.quantum_theorem : ThreeXorsKeyExchange.QuantumTheorem (24669 declarations replayed)
+PASS ThreeXorsKeyExchange.quantum_exchange_is_secure : ThreeXorsKeyExchange.QuantumExchangeIsSecure (0 declarations replayed)
+PASS ThreeXorsKeyExchange.quantum_includes_classical : ThreeXorsKeyExchange.QuantumIncludesClassical (9 declarations replayed)
+PASS ThreeXorsKeyExchange.quantum_any_stretch : ThreeXorsKeyExchange.QuantumAnyStretch (0 declarations replayed)
+PASS ThreeXorsKeyExchange.quantum_seven_fifths : ThreeXorsKeyExchange.QuantumSevenFifths (7 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.qIndist_session [6 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.qIndist_of_agree [1 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.subexponential_of_exponential (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.quantumExchangeExists_of_encryption [4 declarations outside the trusted modules] (0 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.conclusion_gives_one_way_functions [4 declarations outside the trusted modules] (393 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.conclusion_gives_encryption [4 declarations outside the trusted modules] (81 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.quantum_conclusion_is_stronger [4 declarations outside the trusted modules] (11 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.power_seven_fifths (2 declarations replayed)
+PROOF-ONLY ThreeXorsKeyExchange.exchange_gives_key_agreement [5 declarations outside the trusted modules] (8 declarations replayed)
+AXIOMS propext Classical.choice Quot.sound
+DONE bad=0
+GROUP quantum 21056706e694b408 passed
+exit=0

@@ -1,0 +1,9 @@
+PASS audit: 1190 modules, 27326 theorems; listed: 1 statement opaque
+12 planted cases are judged rightly
+accepted main:ThreeXorsKeyExchange.Main (4 modules, con-leche and nanoda): 17 names, 90443 declarations, 1129 MB, con-leche 48 s 1.5 GB, nanoda 121 s 1.2 GB
+PASS kernels: 17 theorems in con-leche and nanoda
+
+real	3m37.052s
+user	6m17.300s
+sys	0m18.380s
+exit=0

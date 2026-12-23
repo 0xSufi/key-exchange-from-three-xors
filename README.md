@@ -1,9 +1,22 @@
 # Key exchange from three XORs and an AND gate
 
+<p align="center"><img src="figures/banner.svg" width="880" alt="If Goldreich's function is hard to invert, two strangers can agree on a secret bit. Five secret bits pass through three XOR gates and one AND gate and give one public bit."></p>
+
+<p align="center">
+<a href="#the-protocol">Protocol</a> ·
+<a href="#the-statements">Statements</a> ·
+<a href="#prototype">Prototype</a> ·
+<a href="#checking-it">Checking it</a> ·
+<a href="#audit-of-the-definitions">Audit</a> ·
+<a href="#limits">Limits</a>
+</p>
+
 Goldreich's function takes a secret string *s* of *n* bits. For each output, five positions are picked at random and
 published together with the bit
 
 > *s*<sub>i</sub> + *s*<sub>j</sub> + *s*<sub>k</sub> + *s*<sub>l</sub> *s*<sub>m</sub> (mod 2).
+
+<p align="center"><img src="figures/function.svg" width="880" alt="A row of secret bits. Five are picked: three go into XOR gates and two into an AND gate. The result is one bit in a longer row of public output bits."></p>
 
 **Theorem.** If this function, with *n*<sup>1.4</sup> outputs, is hard to invert for circuits of polynomial
 size, then two parties can agree on a secret bit in two messages, in polynomial time, and no eavesdropper of polynomial
@@ -21,6 +34,8 @@ Lean's kernel and two other kernels, con-leche and nanoda, accept the proofs.
 
 ## What is new here and what is not
 
+<p align="center"><img src="figures/proof.svg" width="880" alt="The assumption gives public-key encryption by note 000018 of crypto-notes, about 100,000 lines of Lean. Encryption gives key exchange in two messages by this folder."></p>
+
 The hard part is not new. Note [000018](https://github.com/anthropics/crypto-notes/tree/main/notes/000018-pke-from-three-xors)
 of the crypto-notes repository proves in Lean that the same assumption gives public-key encryption secure against
 chosen-ciphertext attacks. That proof is about a hundred thousand lines long. This folder adds the key exchange on
@@ -37,6 +52,8 @@ top of it:
 The steps from encryption to key agreement use lemmas of the repository's shared library.
 
 ## The protocol
+
+<p align="center"><img src="figures/protocol.svg" width="880" alt="Alice sends a public key. Bob encrypts a coin toss under it and sends the ciphertext. Alice decrypts. Eve reads both messages and cannot tell the key from a coin toss."></p>
 
 1. Alice draws a pair of keys of the encryption scheme and sends the public key.
 2. Bob tosses a coin, encrypts the outcome under the public key and sends the ciphertext. The outcome is his key.
@@ -146,6 +163,11 @@ keeps the exchange and replaces the encryption scheme, which cannot be run, by a
 is **not secure**: an eavesdropper that reads a session in under a second is included. Its README says what the
 prototype shows and what it does not.
 
+<p align="center"><img src="figures/prototype.svg" width="880" alt="A session of the prototype: a public key of 4,460 bytes, then 128 ciphertexts and a confirmation, 7.3 MB, then one encrypted record each way. An eavesdropper that relays the session reads both records."></p>
+
+In the picture the eavesdropper sits on the line, as in the last step of `prototype/test.sh`. Without it the client
+talks to the server directly, and the messages are the same.
+
 ## Checking it
 
     NOTES=/path/to/crypto-notes MATHLIB=/path/to/mathlib4 ./check.sh
@@ -164,6 +186,8 @@ inputs are in [`kernels/`](kernels).
 
 The last runs are in [`check.log`](check.log) and [`kernels.log`](kernels.log). They used Lean 4.34.1, Mathlib at
 commit `d13f23b` and crypto-notes at commit `a9d52cd`:
+
+<p align="center"><img src="figures/checks.svg" width="880" alt="3 kernels agree: Lean, con-leche, nanoda. 3 standard axioms. 12 theorems and 5 tests. 1,190 modules compiled, none failed. 90,443 declarations exported to con-leche and nanoda."></p>
 
 - 1190 modules compiled, none failed;
 - all twelve theorems of the tables above passed, with 23,151 declarations replayed in Lean's kernel for the
@@ -240,6 +264,13 @@ its paper. The proofs were not read, since the kernels check them.
 
 ## Limits
 
+<p align="center"><img src="figures/stretch.svg" width="880" alt="With n to the power sigma outputs, the known attacks take time about exp(n to the power 3 minus 2 sigma): exp(n to the 0.2) at n to the 1.4 outputs, and polynomial time from n to the 1.5 outputs on."></p>
+
+The figure draws the running time of the known algorithms that tell the outputs from random bits. The output agrees
+with the sum of its three XOR inputs three times in four, so the algorithms that refute random 3-XOR apply
+(Raghavendra, Rao and Schramm, 2017). With *n*<sup>σ</sup> outputs and σ below 1.5 they take time about
+exp(*n*<sup>3 − 2σ</sup>).
+
 - **The assumption is unproven.** It is of interest below *n*<sup>1.5</sup> outputs, as at *n*<sup>1.4</sup>, where
   no polynomial-time attack is known. From about *n*<sup>1.5</sup> outputs on, attacks in polynomial time are known,
   so there the assumption is likely false and the theorem then says nothing. Below
@@ -260,3 +291,8 @@ its paper. The proofs were not read, since the kernels check them.
   review. The shared library tests its definitions in its `Sanity` folder.
 - **The kernels share a front end.** The three kernels check the same compiled terms. That those terms are what the
   source text says rests on Lean's elaborator and on the exporter, which only Lean itself provides.
+
+## Figures
+
+The pictures are SVG files in [`figures/`](figures), written by [`figures/make.py`](figures/make.py). Each number in
+them is copied from this README, from the prototype's README or from the two logs.

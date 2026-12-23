@@ -1,0 +1,6 @@
+library Mathlib Batteries Aesop Qq ProofWidgets Plausible ImportGraph LeanSearchClient Cli
+part main $OUT/data4_ex-cc_uncond-pke_key-exchange-from-three-xors_lean:$OUT/000018-pke-from-three-xors_lean:$OUT/shared:$OUT/common:$OUT/bridges $HERE/lean $NOTES/notes/000018-pke-from-three-xors/lean $NOTES/notes/000017-index-of-encryption-and-complexity-notes/lean/shared $NOTES/notes/000017-index-of-encryption-and-complexity-notes/lean/common $NOTES/notes/000017-index-of-encryption-and-complexity-notes/lean/bridges
+claim ThreeXorsKeyExchange.Main ThreeXorsKeyExchange.main_theorem ThreeXorsKeyExchange.protocol_theorem ThreeXorsKeyExchange.exchange_is_secure ThreeXorsKeyExchange.any_stretch ThreeXorsKeyExchange.any_stretch_protocol ThreeXorsKeyExchange.any_exponent ThreeXorsKeyExchange.seven_fifths
+claim ThreeXorsKeyExchange.Quantum ThreeXorsKeyExchange.quantum_exchange_is_secure ThreeXorsKeyExchange.quantum_includes_classical
+claim ThreeXorsKeyExchange.QuantumMain ThreeXorsKeyExchange.quantum_theorem ThreeXorsKeyExchange.quantum_any_stretch ThreeXorsKeyExchange.quantum_seven_fifths
+claim ThreeXorsKeyExchange.Sanity ThreeXorsKeyExchange.conclusion_gives_one_way_functions ThreeXorsKeyExchange.conclusion_gives_encryption ThreeXorsKeyExchange.quantum_conclusion_is_stronger ThreeXorsKeyExchange.power_seven_fifths ThreeXorsKeyExchange.exchange_gives_key_agreement

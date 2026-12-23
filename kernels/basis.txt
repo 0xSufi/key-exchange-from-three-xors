@@ -1,0 +1,1 @@
+opaque String.Internal.append -- the text of a panic message, in the library instance behind x[i]? in Complexity.TuringMachine.inputCell; the value of x[i]? does not depend on it

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-labelledby="t d">
+<title id="t">The key exchange in two messages</title>
+<desc id="d">Alice draws a pair of keys and sends the public key. Bob tosses a coin, encrypts the outcome under the public key and sends the ciphertext; the outcome is his key. Alice decrypts the ciphertext to get her key. Eve reads both messages and cannot tell the key from a coin toss.</desc>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.flow { fill: none; stroke-linecap: round; stroke-dasharray: 3 15; animation: flow 1.4s linear infinite; }
+.slow { animation-duration: 2.4s; }
+.tw1 { animation: twinkle 5s ease-in-out infinite; }
+.tw2 { animation: twinkle 7s ease-in-out -2s infinite; }
+.tw3 { animation: twinkle 9s ease-in-out -5s infinite; }
+@keyframes flow { from { stroke-dashoffset: 18; } to { stroke-dashoffset: 0; } }
+@keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .flow, .tw1, .tw2, .tw3 { animation: none; } }
+</style>
+<defs></defs>
+<rect x="0.5" y="0.5" width="879" height="519" rx="14" fill="#0f141c" stroke="#2c3648"/>
+<circle cx="150" cy="46" r="20" fill="#338ced" fill-opacity="0.2" stroke="#338ced" stroke-width="2"/><text x="150" y="52" font-size="17" fill="#efefef" text-anchor="middle" font-weight="700">A</text><text x="150" y="88" font-size="15" fill="#efefef" text-anchor="middle" font-weight="600">Alice</text>
+<circle cx="440" cy="46" r="20" fill="#eb6263" fill-opacity="0.2" stroke="#eb6263" stroke-width="2"/><text x="440" y="52" font-size="17" fill="#efefef" text-anchor="middle" font-weight="700">E</text><text x="440" y="88" font-size="15" fill="#efefef" text-anchor="middle" font-weight="600">Eve</text><text x="440" y="106" font-size="12" fill="#a3abb8" text-anchor="middle">listens to the line</text>
+<circle cx="730" cy="46" r="20" fill="#00a888" fill-opacity="0.2" stroke="#00a888" stroke-width="2"/><text x="730" y="52" font-size="17" fill="#efefef" text-anchor="middle" font-weight="700">B</text><text x="730" y="88" font-size="15" fill="#efefef" text-anchor="middle" font-weight="600">Bob</text>
+<path d="M150,104 V440" stroke="#2c3648" stroke-width="1.5" stroke-dasharray="4 6"/>
+<path d="M730,104 V440" stroke="#2c3648" stroke-width="1.5" stroke-dasharray="4 6"/>
+<path d="M440,118 V352" stroke="#eb6263" stroke-width="1.5" stroke-dasharray="2 5" opacity="0.8"/>
+<rect x="38" y="122" width="224" height="66" rx="10" fill="#171e2a" stroke="#2c3648" stroke-width="1" /><rect x="38" y="132" width="3" height="46" rx="1.5" fill="#338ced"/><text x="54" y="150" font-size="13.5" fill="#efefef" class="mono">(pk, sk) ← Gen</text><text x="54" y="172" font-size="12.5" fill="#a3abb8">draws a pair of keys</text>
+<path d="M150,218 H720" stroke="#338ced" stroke-width="2" fill="none"/><path d="M150,218 H720" class="flow slow" stroke="#efefef" stroke-width="2.4"/><path d="M728,218 l-11,-6 v12 Z" fill="#338ced"/>
+<circle cx="176" cy="200" r="10" fill="#338ced"/><text x="176" y="204.5" font-size="12.5" fill="#0f141c" text-anchor="middle" font-weight="700">1</text><text x="194" y="205" font-size="13.5" fill="#efefef">the public key pk</text>
+<rect x="618" y="238" width="224" height="66" rx="10" fill="#171e2a" stroke="#2c3648" stroke-width="1" /><rect x="618" y="248" width="3" height="46" rx="1.5" fill="#00a888"/><text x="634" y="266" font-size="13.5" fill="#efefef" class="mono">b ← a coin toss</text><text x="634" y="288" font-size="13.5" fill="#efefef" class="mono">c ← Enc(pk, b)</text>
+<path d="M730,334 H160" stroke="#00a888" stroke-width="2" fill="none"/><path d="M730,334 H160" class="flow slow" stroke="#efefef" stroke-width="2.4"/><path d="M152,334 l11,-6 v12 Z" fill="#00a888"/>
+<circle cx="578" cy="316" r="10" fill="#00a888"/><text x="578" y="320.5" font-size="12.5" fill="#0f141c" text-anchor="middle" font-weight="700">2</text><text x="596" y="321" font-size="13.5" fill="#efefef">the ciphertext c</text>
+<circle cx="440" cy="218" r="5.5" fill="#0f141c" stroke="#eb6263" stroke-width="2"/>
+<circle cx="440" cy="334" r="5.5" fill="#0f141c" stroke="#eb6263" stroke-width="2"/>
+<rect x="364" y="252" width="152" height="44" rx="10" fill="#171e2a" stroke="#eb6263" stroke-width="1" /><text x="440" y="279" font-size="13.5" fill="#efefef" text-anchor="middle">reads pk and c</text>
+<rect x="38" y="366" width="224" height="50" rx="10" fill="#171e2a" stroke="#2c3648" stroke-width="1" /><rect x="38" y="376" width="3" height="30" rx="1.5" fill="#338ced"/><text x="54" y="394" font-size="13.5" fill="#efefef" class="mono">key = Dec(sk, c)</text><g fill="none" stroke="#d28e05" stroke-width="2.2" stroke-linecap="round"><circle cx="226" cy="391" r="6"/><path d="M232,391 h15 m-4,0 v5 m-5,-5 v4"/></g>
+<rect x="618" y="366" width="224" height="50" rx="10" fill="#171e2a" stroke="#2c3648" stroke-width="1" /><rect x="618" y="376" width="3" height="30" rx="1.5" fill="#00a888"/><text x="634" y="394" font-size="13.5" fill="#efefef" class="mono">key = b</text><g fill="none" stroke="#d28e05" stroke-width="2.2" stroke-linecap="round"><circle cx="806" cy="391" r="6"/><path d="M812,391 h15 m-4,0 v5 m-5,-5 v4"/></g>
+<rect x="302" y="366" width="276" height="50" rx="10" fill="#171e2a" stroke="#eb6263" stroke-width="1" /><text x="440" y="388" font-size="13" fill="#efefef" text-anchor="middle">cannot tell the key</text><text x="440" y="406" font-size="13" fill="#efefef" text-anchor="middle">from a coin toss</text>
+<path d="M40,452 H840" stroke="#2c3648"/>
+<text x="440" y="478" font-size="13" fill="#a3abb8" text-anchor="middle">If the encryption scheme errs with probability δ and hides a bit up to advantage ε,</text>
+<text x="440" y="499" font-size="13" fill="#efefef" text-anchor="middle">the two keys differ with probability at most δ, and Eve has advantage at most δ + ε.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 318" width="880" height="318" role="img" aria-labelledby="t d">
+<title id="t">From the assumption to key exchange</title>
+<desc id="d">The assumption that the function with n to the 1.4 outputs is hard to invert gives public-key encryption, by note 000018 of crypto-notes, and encryption gives key exchange in two messages, by this folder.</desc>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.flow { fill: none; stroke-linecap: round; stroke-dasharray: 3 15; animation: flow 1.4s linear infinite; }
+.slow { animation-duration: 2.4s; }
+.tw1 { animation: twinkle 5s ease-in-out infinite; }
+.tw2 { animation: twinkle 7s ease-in-out -2s infinite; }
+.tw3 { animation: twinkle 9s ease-in-out -5s infinite; }
+@keyframes flow { from { stroke-dashoffset: 18; } to { stroke-dashoffset: 0; } }
+@keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .flow, .tw1, .tw2, .tw3 { animation: none; } }
+</style>
+<defs></defs>
+<rect x="0.5" y="0.5" width="879" height="317" rx="14" fill="#0f141c" stroke="#2c3648"/>
+<rect x="30" y="34" width="240" height="128" rx="10" fill="#171e2a" stroke="#2c3648" stroke-width="1" />
+<rect x="48" y="34" width="44" height="4" rx="2" fill="#d28e05"/>
+<text x="48" y="66" font-size="11.5" fill="#a3abb8" font-weight="600" letter-spacing="1.3">ASSUMPTION</text>
+<text x="48" y="94" font-size="15.5" fill="#efefef" font-weight="500">Goldreich's function with</text>
+<text x="48" y="116" font-size="15.5" fill="#efefef" font-weight="500">n<tspan dy="-6.2" font-size="11.2">1.4</tspan><tspan dy="6.2"> outputs is hard</tspan></text>
+<text x="48" y="138" font-size="15.5" fill="#efefef" font-weight="500">to invert</text>
+<rect x="320" y="34" width="240" height="128" rx="10" fill="#171e2a" stroke="#2c3648" stroke-width="1" />
+<rect x="338" y="34" width="44" height="4" rx="2" fill="#9887ef"/>
+<text x="338" y="66" font-size="11.5" fill="#a3abb8" font-weight="600" letter-spacing="1.3">ENCRYPTION</text>
+<text x="338" y="94" font-size="15.5" fill="#efefef" font-weight="500">Public-key encryption,</text>
+<text x="338" y="116" font-size="15.5" fill="#efefef" font-weight="500">secure against chosen-</text>
+<text x="338" y="138" font-size="15.5" fill="#efefef" font-weight="500">ciphertext attacks</text>
+<rect x="610" y="34" width="240" height="128" rx="10" fill="#171e2a" stroke="#2c3648" stroke-width="1" />
+<rect x="628" y="34" width="44" height="4" rx="2" fill="#00a888"/>
+<text x="628" y="66" font-size="11.5" fill="#a3abb8" font-weight="600" letter-spacing="1.3">KEY EXCHANGE</text>
+<text x="628" y="94" font-size="15.5" fill="#efefef" font-weight="500">Two parties agree on a</text>
+<text x="628" y="116" font-size="15.5" fill="#efefef" font-weight="500">secret bit in two</text>
+<text x="628" y="138" font-size="15.5" fill="#efefef" font-weight="500">messages</text>
+<path d="M281,98 h20" stroke="#a3abb8" stroke-width="2"/><path d="M309,98 l-10,-6 v12 Z" fill="#a3abb8"/>
+<path d="M571,98 h20" stroke="#a3abb8" stroke-width="2"/><path d="M599,98 l-10,-6 v12 Z" fill="#a3abb8"/>
+<path d="M150,176 v8 H432 v-8" fill="none" stroke="#9887ef" stroke-width="1.6" stroke-linejoin="round"/><path d="M291.0,184 v8" stroke="#9887ef" stroke-width="1.6"/><text x="291" y="212" font-size="13" fill="#efefef" text-anchor="middle">note 000018 of crypto-notes</text><text x="291" y="231" font-size="13" fill="#a3abb8" text-anchor="middle">about 100,000 lines of Lean</text>
+<path d="M448,176 v8 H730 v-8" fill="none" stroke="#00a888" stroke-width="1.6" stroke-linejoin="round"/><path d="M589.0,184 v8" stroke="#00a888" stroke-width="1.6"/><text x="589" y="212" font-size="13" fill="#efefef" text-anchor="middle">this folder</text><text x="589" y="231" font-size="13" fill="#a3abb8" text-anchor="middle">the protocol and the proof that it is secure</text>
+<path d="M40,258 H840" stroke="#2c3648"/>
+<text x="440" y="288" font-size="13" fill="#a3abb8" text-anchor="middle">The chain holds for Boolean circuits and for quantum circuits, at polynomial and at subexponential size.</text>
+</svg>

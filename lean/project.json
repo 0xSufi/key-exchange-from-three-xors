@@ -5,7 +5,9 @@
  ],
  "trusted": [
   "ThreeXorsKeyExchange.Definitions",
-  "ThreeXorsKeyExchange.Statements"
+  "ThreeXorsKeyExchange.Statements",
+  "ThreeXorsKeyExchange.QuantumDefinitions",
+  "ThreeXorsKeyExchange.QuantumStatements"
  ],
  "checks": {
   "main": {
@@ -32,6 +34,28 @@
     "ThreeXorsKeyExchange.exchangeExists_of_encryption",
     "ThreeXorsKeyExchange.encryption_of_hard",
     "ThreeXorsKeyExchange.power_has_polynomial_stretch"
+   ]
+  },
+  "quantum": {
+   "modules": [
+    "ThreeXorsKeyExchange.QuantumMain",
+    "ThreeXorsKeyExchange.Quantum"
+   ],
+   "statements": [
+    "ThreeXorsKeyExchange.QuantumStatements"
+   ],
+   "theorems": [
+    "ThreeXorsKeyExchange.quantum_theorem",
+    "ThreeXorsKeyExchange.quantum_exchange_is_secure",
+    "ThreeXorsKeyExchange.quantum_includes_classical",
+    "ThreeXorsKeyExchange.quantum_any_stretch",
+    "ThreeXorsKeyExchange.quantum_seven_fifths"
+   ],
+   "steps": [
+    "ThreeXorsKeyExchange.qIndist_session",
+    "ThreeXorsKeyExchange.qIndist_of_agree",
+    "ThreeXorsKeyExchange.subexponential_of_exponential",
+    "ThreeXorsKeyExchange.quantumExchangeExists_of_encryption"
    ]
   }
  }

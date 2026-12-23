@@ -39,7 +39,8 @@
   "quantum": {
    "modules": [
     "ThreeXorsKeyExchange.QuantumMain",
-    "ThreeXorsKeyExchange.Quantum"
+    "ThreeXorsKeyExchange.Quantum",
+    "ThreeXorsKeyExchange.Sanity"
    ],
    "statements": [
     "ThreeXorsKeyExchange.QuantumStatements"
@@ -55,7 +56,12 @@
     "ThreeXorsKeyExchange.qIndist_session",
     "ThreeXorsKeyExchange.qIndist_of_agree",
     "ThreeXorsKeyExchange.subexponential_of_exponential",
-    "ThreeXorsKeyExchange.quantumExchangeExists_of_encryption"
+    "ThreeXorsKeyExchange.quantumExchangeExists_of_encryption",
+    "ThreeXorsKeyExchange.conclusion_gives_one_way_functions",
+    "ThreeXorsKeyExchange.conclusion_gives_encryption",
+    "ThreeXorsKeyExchange.quantum_conclusion_is_stronger",
+    "ThreeXorsKeyExchange.power_seven_fifths",
+    "ThreeXorsKeyExchange.exchange_gives_key_agreement"
    ]
   }
  }

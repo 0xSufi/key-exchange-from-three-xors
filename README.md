@@ -139,6 +139,13 @@ The assumption and the notions of security come from elsewhere:
 - `quantumCircuits`, `IsAdmissible` and the quantum `HardToInvert` are in `ThreeXors/Paper` of note 000018. `QIndist`,
   `PostQuantumCCA`, gates and circuits are in `Shared/Quantum/Definitions` of the shared library.
 
+## Prototype
+
+[`prototype/`](prototype) runs the exchange between a client and a server over TCP, in C, C++ and TypeScript. It
+keeps the exchange and replaces the encryption scheme, which cannot be run, by a small one on the same function. It
+is **not secure**: an eavesdropper that reads a session in under a second is included. Its README says what the
+prototype shows and what it does not.
+
 ## Checking it
 
     NOTES=/path/to/crypto-notes MATHLIB=/path/to/mathlib4 ./check.sh

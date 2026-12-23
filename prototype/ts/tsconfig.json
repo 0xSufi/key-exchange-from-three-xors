@@ -11,5 +11,5 @@
     "noUnusedParameters": true,
     "types": ["node"]
   },
-  "files": ["kex.ts"]
+  "files": ["kex.ts", "eve.ts"]
 }

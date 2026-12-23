@@ -180,7 +180,7 @@ Lean checks that the proofs follow from the definitions. Whether the definitions
 separate question, and this is how it was examined.
 
 **What was read.** The twelve statements depend on definitions in 4 files of this folder, 3 files of note 000018 and 18
-files of the shared library. That list was computed from the compiled statements, not from the imports. Every definition
+files of the shared library. That list was computed from the compiled statements by [`audit/Reach.lean`](audit/Reach.lean), not from the imports. Every definition
 on it was read, and compared with the usual definitions of the field. They are short: the checker counts 506 lines of
 statements and 2063 lines of library definitions, part of which the statements do not use. Mathlib's definitions
 (real numbers, matrices, finite sums) were not read.
@@ -191,6 +191,12 @@ indexing also holds the text of a panic message for `l[i]!`. No value depended o
 the messages by `headD` and `tail`, which do not touch it. The shared library's Turing machine reads its input by
 `x[i]?` and reaches the same constant in the same way. That file is not ours to change, so the constant is listed in
 [`kernels/basis.txt`](kernels/basis.txt), as the repository's own notes list it.
+
+**What can be run again.** `NOTES=… MATHLIB=… audit/run.sh` runs the two files of [`audit/`](audit) after
+`./check.sh`, and [`audit/audit.log`](audit/audit.log) is their last output. `Reach.lean` lists the definitions
+under the statements and shows through which definitions a statement reaches the opaque constant. `Axioms.lean` asks
+Lean itself for the axioms under each theorem, and has it accept two theorems against their statements written out
+in full.
 
 **What was checked by machine.** The files of this folder declare no instance, notation, attribute, option or macro,
 so they cannot change how a statement is read. No statement reaches any other opaque, partial or unsafe constant, or
